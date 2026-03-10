@@ -1,0 +1,18 @@
+[0.155s] Invoking command in '/ros2_ws/build/teleop_controller': PYTHONPATH=/ros2_ws/build/teleop_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ros2_ws/install/teleop_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /ros2_ws/build/teleop_controller/build --no-deps
+[0.214s] running develop
+[0.235s] running egg_info
+[0.235s] creating teleop_controller.egg-info
+[0.235s] writing teleop_controller.egg-info/PKG-INFO
+[0.236s] writing dependency_links to teleop_controller.egg-info/dependency_links.txt
+[0.236s] writing entry points to teleop_controller.egg-info/entry_points.txt
+[0.236s] writing requirements to teleop_controller.egg-info/requires.txt
+[0.237s] writing top-level names to teleop_controller.egg-info/top_level.txt
+[0.237s] writing manifest file 'teleop_controller.egg-info/SOURCES.txt'
+[0.238s] reading manifest file 'teleop_controller.egg-info/SOURCES.txt'
+[0.239s] writing manifest file 'teleop_controller.egg-info/SOURCES.txt'
+[0.240s] running build_ext
+[0.240s] Creating /ros2_ws/install/teleop_controller/lib/python3.10/site-packages/teleop-controller.egg-link (link to .)
+[0.241s] Installing teleop_node script to /ros2_ws/install/teleop_controller/lib/teleop_controller
+[0.242s] 
+[0.245s] Installed /ros2_ws/build/teleop_controller
+[0.251s] Invoked command in '/ros2_ws/build/teleop_controller' returned '0': PYTHONPATH=/ros2_ws/build/teleop_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ros2_ws/install/teleop_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /ros2_ws/build/teleop_controller/build --no-deps
